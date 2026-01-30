@@ -1,0 +1,44 @@
+{
+  "device_id": "smits-macbook-air",
+  "repos": [
+    {
+      "name": "notes",
+      "path": "~/knowledge/notes"
+    },
+    {
+      "name": "code",
+      "path": "~/knowledge/code"
+    },
+    {
+      "name": "images",
+      "path": "~/knowledge/images"
+    }
+  ],
+  "peers": [
+    {
+      "name": "linux-pc",
+      "host": "600169-0",
+      "ssh_user": "smit",
+      "ssh_key": "~/.ssh/id_ed25519"
+    },
+    {
+      "name": "android",
+      "host": "oneplus-iv2201",
+      "ssh_user": "u0_a123",
+      "ssh_key": "~/.ssh/id_ed25519"
+    }
+  ],
+  "api_port": 7123,
+  "debounce_ms": 2000,
+  "sync_interval_minutes": 15,
+  "ignore_patterns": [
+    ".git",
+    "*.swp",
+    "*.swo",
+    "*~",
+    ".DS_Store",
+    "*.tmp",
+    "*.log"
+  ]
+}
+  
